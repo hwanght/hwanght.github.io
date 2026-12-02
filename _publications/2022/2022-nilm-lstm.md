@@ -5,6 +5,7 @@ selected:       false
 pub:            "IEEE Transactions on Instrumentation and Measurement"
 pub_post:       ", vol. 71, pp. 1-11,"
 pub_date:       "2022"
+pub_last:       "(IF: 5.6 (2022) / Current IF: 7.0, JCR Q1)"
 authors:
 - Hyeontaek Hwang
 - Sanggil Kang
